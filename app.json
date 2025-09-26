@@ -1,4 +1,8 @@
 {
   "name": "forsa_quran_v2",
-  "displayName": "forsa_quran_v2"
+  "displayName": "forsa_quran_v2",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-5893673534075496~8583106481",
+    "ios_app_id": "ca-app-pub-5893673534075496~8583106481"
+  }
 }
